@@ -1,18 +1,3 @@
-Code Documentation / README
-
-
-Experiment Report: Epilepsy EEG Signal Classification Based on SVM and Random Forest
-
-
-Student ID:   2315105027  
-Name:      Wang Mengqi  
-Class:      Integrated Class 2 
-Date:        2026.12.30   
-
-Department of Electronic Engineering, Huaqiao University
-
-
-
 Repository Structure
 ├── data
 ├── Epileptic Seizure Recognition.csv 	# Dataset
